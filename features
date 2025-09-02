@@ -1,0 +1,311 @@
+// Categorys \\
+Add Barrel To Cart, Adds the Barrel Cosmetic to your Cart
+♦️ lag gun test ♦️, 
+♦️ fling gun v1 ♦️, 
+♦️ fling on touch v1 ♦️, 
+♦️ fling gun v2 ♦️, 
+♦️ fling on touch v2 ♦️, 
+♦️ Settings ♦️, 
+♦️ Enabled ♦️, 
+♦️ Movement ♦️, 
+♦️ Visuals ♦️, 
+♦️ Safety ♦️, 
+♦️ Rig ♦️, 
+♦️ Players ♦️, 
+♦️ Fun ♦️, 
+♦️ Master ♦️, 
+♦️ Projectiles ♦️, 
+♦️ Advantages ♦️, 
+♦️ Overpowered ♦️, 
+
+// Settings \\
+♦️ Menu Settings ♦️, 
+♦️ Movement Settings ♦️, 
+♦️ Visual Settings ♦️, 
+♦️ Safety Settings ♦️, 
+♦️ Rig Settings ♦️, 
+♦️ GunLib Settings ♦️, 
+
+// Menu Settings \\
+Back, 
+Switch Hands, Switches the Hand the Menu is Connected to
+Toggle Disconnect Button, Toggles the Disconnect Button
+Toggle Notifications, Toggles the Notifications
+Clear Notifications, Clears the Notifcations on screen
+VR Array List, Toggles the VR Array List
+PC Array List, Toggles the PC Array List
+Lowercase Arraylists, Makes all text in Arraylist's Lowercase
+Lowercase Menu, Makes all text in on the Menu Lowercase
+Change Menu Style: Bottom Page Buttons, Changes the Style of the Menu
+Menu Customization, Changes The Category To Menu Customization
+Change Button Sound: Creamy Click, Changes the Button Sound when Clicking a Button
+Change Player Camera Position: 3rd Person, Changes the Position of the Player Camera
+Change PC Menu Background: Above Stump, Changes the Position of the Menu on PC
+Round Menu, Makes the Menu Rounded
+Menu Animations, Animates the Opening and Closing of the Menu
+Menu Trail, Gives the Menu a Trail when Opened
+Clicker Trail, Gives the Clicker a Trail when Opened
+Presets, Changes The Category To Presets
+Save Prefs, Saves the Enabled Mods
+Load Prefs, Loads the Saved Enabled Mods
+Refresh Menu, Refresh's the Menu
+Disable All Mods, Disables every Enabled Mod
+
+// Movement Settings \\
+Back, 
+Change Platform Type: Normal, Changes the Platform Type
+Change Speedboost Speed: Speedboost, Changes the Speedboost Speed
+Change Fly Speed: Normal, Changes the Fly Speed
+Change Wall Walk Strength: Medium/Normal, Changes the Wall Walk Strength
+
+// Visual Settings \\
+Back, 
+Change ESP Type: Player Color, Changes the ESP Type
+
+// Safety Settings \\
+Back, 
+Anti Report Noftification, Toggles the Anti Report Notification
+Anti Cheat Noftification, Toggles the Anti Cheat Notification
+
+// Rig Settings \\
+Back, 
+Disable Ghost Rig, Disables the Ghost Rig
+Ghost Rig Color: Player Color, Changes the Ghost Rig Color
+
+// Gun Template Settings \\
+Back, 
+Preview GunLib, Previews the GunLib 1
+Change Gun Style: Smooth, Changes the Gun Style
+Change Gun Line Size: 0.001, Changes the Size of the Gun Line
+Change Gun Sphere Size: 0.01, Changes the Size of the Gun Sphere
+Left Hand Gun, Changes the Gun to your Left Hand
+
+// Movement \\
+♦️ Movement Settings ♦️, 
+WASD Fly, Lets you Move around with WASD on your keyboard
+Platforms, Platforms that spawn underneath your hands
+Speedboost, Gives you extra Speed
+Grip Speedboost [LG/RG], Gives you extra Speed when holding Grips
+Trigger Speedboost [LT/RT], Gives you extra Speed when holding Triggers
+Fly [A], Lets you Fly wherever you look
+Joystick Fly [J], Lets you Fly wherever your Joystick points
+Hand Fly [A], Lets you Fly wherever your hand is pointing
+Trigger Fly [RT], Lets you Fly wherever you look
+Grip Fly [RG], Lets you Fly wherever you look
+NoClip, Disables all Colliding Objects
+NoClip Fly, Lets you Fly wherever you look, With Colliding Objects Disabled
+Low Gravity, Gives you Low Gravity
+High Gravity, Gives you High Gravity
+Zero Gravity, Gives you Zero Gravity
+Wall Walk [RG], Pulls you toward the Wall you last hit
+Dash [A], Gives you a Dash wherever your looking
+TP Dash, Gives you a Teleport Dash wherever your looking
+Teleport Gun, Gives you a Teleport Gun
+Grappling Hooks [LG/RG | LT/RT], Spawns Grappling Hooks
+Spider-Man [LG/RG], Spawns Spider-Man Web Shooters
+Ender Pearl, Gives an Enderpearl to throw and Teleport To
+Frozone, Gives Ice Platforms to slide on
+Up and Down, Moves you Up or Down
+Left and Right, Moves you Left or Right
+Forwards and Backwards, Moves you Forwards or Backwards
+Iron Monke, Gives you Iron Man Thrusters
+Car Monke, Lets you become a 'Car'
+Bouncy, Gives you a little bounce when you hit the ground
+No Tag Freeze, Removes the Freeze after you get Tagged
+Force Tag Freeze, Forces the Freeze after you get Tagged
+Fast Swim, Lets you Swim Fast
+Air Swim, Lets you Swim in the Air
+
+// Visuals \\
+♦️ Visual Settings ♦️, 
+Chams, Puts a Bright ESP on Every Player
+Bone ESP, Puts a Bone ESP on Every Player
+Skeleton ESP, Puts a Skeleton ESP on Every Player
+3D Box ESP, Puts a 3D Box ESP on Every Player
+2D Box ESP, Puts a 2D Box ESP on Every Player
+3D Corner Box ESP, Puts a 3D Corner Box ESP on Every Player
+2D Corner Box ESP, Puts a 2D Corner Box ESP on Every Player
+Name-Tag ESP, Shows Name, FPS, Distance, above Every Player
+Advanced Name-Tag ESP, Advanced Version of 'Name-Tag ESP'
+Tracers, Puts lines from your hand to Every Player
+Day, Sets the time of Day to 'Day'
+Evening, Sets the time of Day to 'Evening'
+Night, Sets the time of Day to 'Night'
+Morning, Sets the time of Day to 'Morning'
+
+// Safety \\
+♦️ Safety Settings ♦️, 
+Auto Flush RPC's, Automatically Flushes all RPC's
+Check if Master, Checks if your Master Client
+Join Random, Joins a Random Room
+Anti Report, Stops you from getting reported
+Anti Ban, Lowers your chances of getting banned
+Disconnect | LT, Disconnects you when pressing LT
+Disconnect | RT, Disconnects you when pressing RT
+Quit Game, Quits your game
+Restart Game, Restarts your game
+Disable Network Triggers, Disables the Network Triggers
+Disable Quit Box, Disables the Quit Box
+Disable Map Triggers, Disables the Map Triggers
+Anti AFK, Disables you getting kicked when taking off your headset
+
+// Rig \\
+♦️ Rig Settings ♦️, 
+Long Arms, Gives you longer arms
+Ghost Monke, Lets you become a ghost
+Invis Monke, Lets you become Invisible
+Grab Rig, Lets you grab your Rig
+Rig Gun, Moves your rig to the End of the gun
+Mute Gun, Mutes the Locked Player
+Mute All, Mutes all the Players in the Room
+Report Gun, Reports the Locked Player
+Report All, Reports all the Players in the Room
+Head Gun, Gives Head to the Locked Player
+Backshots Gun, Gives Backshots to the Locked Player
+Copy Movement Gun, Copys the Movement of the Locked Player
+Size Changer, Lets you change the size of yourself
+No Finger Movement, Disables you from moving your fingers
+Backwards Head, Makes your head Backwards
+Destroy Head, Destroys your head
+Spin Head X, Spin's your head in the X direction
+Spin Head Y, Spin's your head in the Y direction
+Spin Head Z, Spin's your head in the Z direction
+Spaz Monke, Spaz's the Position of your Rig
+Sticky Hands, Makes your hands more sticky
+
+// Advantages \\
+Tag Gun, Tags the Locked Player
+Tag All, Tags all the Players in the Room
+Tag Aura, Tags the Closest Players to you
+Grip Tag Aura, Tags the Closest Players to you when Holding Grips
+Tag Self, Tags yourself when holding Trigger
+Tag Gun [M], Tags the Locked Player, But Master
+Tag All [M], Tags all the Players in the Room, But Master
+Un-Tag Gun [M], Un-Tags the Locked Player, But Master
+Un-Tag All [M], Un-Tags all the Players in the Room, But Master
+
+// Overpowered \\
+Lag Mods, 
+Lag Spike Mods, 
+Slow & Vibrate Mods [ M ], 
+Stutter Mods, 
+Freeze Mods, 
+Crash Mods [ MOUNTAIN ], 
+Snowball Effect Mods, 
+
+// Lag \\
+Back, 
+Lag Gun, Lag's the Locked Player
+Lag All, Lag's all the Players in the Room
+Lag Aura, Lag's the Closest Players to you
+Lag on Touch, Lag's the Player that you touch
+Lag on Your Touch, Lag's the Player that touchs you
+
+// Lag Spike \\
+Back, 
+Lag Spike Gun, Lag Spike's the Locked Player
+Lag Spike All, Lag Spike's all the Players in the Room
+Lag Spike Aura, Lag Spike's the Closest Players to you
+Lag Spike on Touch, Lag Spike's the Player that you touch
+Lag Spike on Your Touch, Lag Spike's the Player that touchs you
+
+// Slow \\
+Back, 
+Slow Gun, Slow down the Locked Player
+Slow All, Slow down all the Players in the Room
+Slow Aura, Slow down the Closest Players to you
+Vibrate Gun, Vibrate the controllers of the Locked Player
+Vibrate All, Vibrates the controllers of all the Players in the Room
+Vibrate Aura, Vibrates the controllers of the Closest Players to you
+Vibrate on Touch, Vibrates the controllers of the Player you touched
+Vibrate on Your Touch, Vibrates the controllers of the Player that touched you
+
+// Stutter \\ 
+Back, 
+Stutter Gun, Stutter Lag's the Locked Player
+Stutter All, Stutter Lag's all the Players in the Room
+Stutter Aura, Stutter Lag's all the Players Closest to you
+Stutter on Touch, Stutter Lag's a Player when you touch their head
+Stutter on Your Touch, Stutter Lag's a Player when they touch your head
+
+// Freeze \\
+Back, 
+Freeze Mods [ HEAVY LAG ], 
+Freeze Mods [ ACTUAL FREEZE ], 
+
+// Freeze Heavy Lag \\ 
+Back, 
+Freeze Lobby, Freeze's the Lobby
+Freeze Gun, Freeze's the Locked Player
+Freeze All, Freeze's all the Players in the Room
+Freeze Aura, Freeze's all the Players Closest to you
+Freeze on Touch, Freeze's a Player when you touch their head
+Freeze on Your Touch, Freeze's a Player when they touch your head
+
+// Freeze Actual Freeze \\ 
+Back, 
+Freeze Gun, Freeze's the Locked Player
+Freeze All, Freeze's all the Players in the Room
+Freeze Aura, Freeze's all the Players Closest to you
+Freeze on Touch, Freeze's a Player when you touch their head
+Freeze on Your Touch, Freeze's a Player when they touch your head
+
+// Crash \\
+Crash Mods [ V1 ], 
+Crash Mods [ V2 ], 
+
+// Crash Mods V1 \\ 
+Back, 
+Crash Gun, Crashes the Locked Player
+Crash All, Crashes all the Players in the Room
+Crash Aura, Crashes all the Players Closest to you
+Crash on Touch, Crashes a Player when you touch their head
+Crash on Your Touch, Crashes a Player when they touch your head
+
+// Crash Mods V2 \\ 
+Back, 
+Crash Gun, Crashes the Locked Player
+Crash All, Crashes all the Players in the Room
+Crash Aura, Crashes all the Players Closest to you
+Crash on Touch, Crashes a Player when you touch their head
+Crash on Your Touch, Crashes a Player when they touch your head
+
+// Snowball \\
+Back, 
+Snowball Gun, Snowball Gun
+Snowball All, Snowball All Players
+Snowball Aura, Snowball Players Around You
+Snowball on Touch, Snowball Player you Touch
+Snowball on Your Touch, Snowball Player that Touched you
+
+// Fun \\
+Max Badge Score, Makes your Quest Badge Score the max it can be
+Water Splash Gun, Splashs Water at the end of the Gun
+Give Water Splash Gun, Makes the Locked Player Splash Water out of their Hand
+Schizophrenic Player Gun, Makes a player Schizophrenic by Shooting Water at ONLY them
+Orbit Water Splash, Makes Water Splash's Orbit you
+Water Splash Hands | LG/RG, Makes Water Splash out of your hands
+Sherbert - Menker, Fun ahh cat that you can throw around
+Camera Gun, Moves a Camera to the end of the Gun
+Camera Blind Gun, Blinds a Player using Cameras
+Camera Orbit, Makes a Camera Orbit you
+Camera Orbit Gun, Makes a Camera Orbit the Locked Player
+Fast Hoverboard, Makes your speed on the Hoverboard Fast
+Slow Hoverboard, Makes your speed on the Hoverboard Slow
+Tall Head Monke, Makes Every Players Head Tall
+Short Head Monke, Makes Every Players Head Short
+Tall Monke, Makes Every Player Tall
+Short Monke, Makes Every Player Short
+Big Monke, Makes Every Player Big
+2D Monke, Makes Every Player 2D
+Bug Gun, Moves the Bug to the end of the Gun
+Grab Bug, Grabs The Bug
+Bat Gun, Moves the Bat to the end of the Gun
+Grab Bat, Grabs The Bat
+
+// Projectiles SS \\
+Change Projectile Type: Small Snowballs, Changes the type of Projectiles being shot or grabbed
+Change Projectile Speed: Slow, Changes the shooting speed of the Projectiles
+Launch Projectiles, Shoots out the Selected Projectiles
+Grab Projectile, Grabs and Drops the Selected Projectiles
+No Snowball Knockback, Disables Snowball Knockback
